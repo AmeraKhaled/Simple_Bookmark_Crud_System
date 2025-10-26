@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookmark</title>
+    <!-- Bookmark Logo Link -->
+    <link rel="shortcut icon" href="Images/favicon.ico" type="image/x-icon">
+    <!-- style Links -->
+    <link rel="stylesheet" href="CSS/all.min.css">
+    <link rel="stylesheet" href="CSS/bootstrap.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <div class="row p-3 g-1">
+            <!-- Modal -->
+            <div class="modal fade" id="invalidModal" tabindex="-1" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered"> <!-- Centers vertically -->
+                    <div class="modal-content custom-modal shadow-lg rounded-4">
+                        <div class="modal-header border-0 pb-0">
+                            <div class="d-flex align-items-center gap-2">
+                                <span class="dot bg-danger"></span>
+                                <span class="dot bg-warning"></span>
+                                <span class="dot bg-success"></span>
+                            </div>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body text-center">
+                            <h5 class="fw-bold text-dark mb-3">
+                                <i class="fa-solid fa-circle-exclamation text-danger me-2"></i>
+                                Site Name or URL is not valid
+                            </h5>
+                            <p class="fw-bold mb-2">Please follow the rules below:</p>
+                            <ul class="list-unstyled text-center fw-bold mx-auto" style="max-width: 320px;">
+                                <li><i class="fa-solid fa-circle-xmark text-danger me-2"></i>Site name must contain at
+                                    least 3 characters</li>
+                                <li><i class="fa-solid fa-circle-xmark text-danger me-2"></i>Site URL must be a valid
+                                    one</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <h1 class="header text-center">
+                Bookmarker
+            </h1>
+            <hr class="dotted-hr">
+            <h2 class="text-center"><i class="fa-solid fa-bookmark"></i> Bookmark your favourite sites <i
+                    class="fa-solid fa-bookmark"></i></h2>
+            <form class="shadow text-white p-5 ">
+                <div class="mb-3">
+                    <label for="exampleFormControlInput1" class="form-label"><i
+                            class="fa-solid fa-book-bookmark p-3"></i>Site Name</label>
+                    <input type="text" class="form-control" id="siteNameInput" placeholder="Bookmark Name"
+                        data-regex="^[A-Z][A-Za-z]{3,9}$">
+                </div>
+                <div class="mb-3">
+                    <label for="exampleFormControlInput1" class="form-label"><i
+                            class="fa-solid fa-link p-3"></i></i>Site URL</label>
+                    <input type="text" class="form-control " id="siteUrlInput" placeholder="Website URL"
+                        data-regex="^(https?|ftp):\/\/[a-zA-Z0-9-]+(\.[a-zA-Z0-9-]+)*\.[a-zA-Z]{2,}(:[0-9]+)?(\/[^\s]*)?(\?[^\s]*)?$">
+                </div>
+                <div class="mb-3">
+                    <label for="exampleFormControlInput1" class="form-label"><i
+                            class="fa-solid fa-link p-3"></i></i>Site Logo</label>
+                    <input type="file" class="form-control " id="siteLogoInput" placeholder="Website URL"
+                        accept=".jpg ,.jpeg ,.png, .gif, .bmp" data-regex="/^[^\\s]+\\.(jpg|jpeg|png|gif|bmp)$/i">
+                </div>
+                <button class="form-control  text-white m-auto shadow" onclick="checkvalidToAdd()" type="button">Add
+                    Bookmark</button>
+            </form>
+            <hr class="dotted-hr">
+        </div>
+        <div class="row g-1" id="BookmarkRow">
+            <!-- <div class="col-md-4">
+                <div class=" shadow bookmarkCard p-3 text-center">
+                    <button class="float-end border-0 bg-transparent"><i class="fa-solid fa-xmark"></i></button>
+                    <img src="Images/images.png" alt="wekibedia" width="100" class="rounded-circle">
+                    <h3>Wekibedia</h3>
+                </div>
+            </div> -->
+        </div>
+
+
+    </div>
+    <script src="JS/bootstrap.bundle.min.js"></script>
+    <script src="JS/main.js"></script>
+</body>
+
+</html>

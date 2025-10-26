@@ -1,0 +1,96 @@
+body {
+    background-image: url(../Images/cristina-gottardi-CSpjU6hYo_0-unsplash.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.header {
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+    font-style: normal;
+    color: white;
+    position: relative;
+    background-image: linear-gradient(#EFA067, #A85C31);
+    color: transparent;
+    background-clip: text;
+
+}
+
+.header::before {
+    content: "";
+    margin: auto;
+    width: 17.5%;
+    height: 30%;
+    bottom: 0;
+    position: absolute;
+    transition: 1s;
+    background-color: #71B3C1;
+    opacity: 0.7;
+
+}
+
+.header:hover::before {
+    height: 50%;
+}
+
+.dotted-hr {
+    border: none;
+    border-top: 3px dotted white;
+    margin: 20px 0;
+}
+
+h2 {
+    background-image: linear-gradient(#EFA067, #A85C31);
+    color: transparent;
+    background-clip: text;
+    /* background-color: aqua; */
+}
+
+.header::selection,
+h2::selection {
+    background: #EFA067;
+    color: white;
+}
+
+form {
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.3);
+}
+
+input {
+    background-color: rgba(255, 255, 255, 0.463) !important;
+}
+
+form button {
+    background-color: rgba(0, 0, 0, 0.267) !important;
+    margin-top: 20px !important;
+    margin-bottom: 20px !important;
+}
+.bookmarkCard{
+    background-color: rgba(255, 255, 255, 0.463);
+    color: white;
+    cursor: pointer;
+    border-radius: 40px;
+    height: 150px;
+}
+.bookmarkCard i{
+    font-size: 20px;
+}
+.custom-modal {
+  background-color: #fffefb;
+  border-radius: 1rem;
+  padding: 0.5rem 1rem;
+  transition: all 0.3s ease;
+}
+
+.custom-modal .dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.modal-backdrop.show {
+  opacity: 0.4; /* softer background */
+}
+
